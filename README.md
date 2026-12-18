@@ -5,9 +5,6 @@ A beginner-friendly Streamlit project that lets students upload text-based PDFs,
 ## Features
 - Upload multiple PDF files
 - Extract text page by page with PyMuPDF
-- Split text into overlapping chunks
-- Embed chunks with Sentence Transformers (`all-MiniLM-L6-v2`)
-- Retrieve relevant chunks using cosine similarity
 - Generate answers with Gemini, with source PDF/page references
 - Generate summaries, study questions, and MCQ quizzes
 - Score quizzes and show explanations
@@ -50,16 +47,5 @@ This project uses retrieval-augmented generation (RAG):
 5. Send the retrieved text to Gemini with instructions to answer only from the PDF context.
 6. Show the answer and retrieved PDF/page references.
 
-## Limitations
-- Scanned/image-only PDFs are not supported because OCR is not included.
-- The embedding model downloads on first use and may take several minutes.
-- Gemini features require an API key and internet connection; API usage may be subject to account limits or charges.
-- Chat history is held in Streamlit session state, not a permanent database. Export it if you need to keep it.
-- AI-generated answers, summaries, and questions may contain mistakes. Verify important details against the source PDF.
-- This is an educational portfolio project, not a production-grade document platform.
 
-## Suggested resume description
-**AI PDF Study Assistant | Python, Streamlit, RAG, Sentence Transformers, Gemini API**
-Built a PDF-based study assistant that extracts and chunks document text, retrieves relevant passages using semantic embeddings and cosine similarity, and uses a Gemini model to generate context-grounded answers with page references, summaries, study questions, and scored MCQ quizzes.
 
-Only include features you have personally run and tested.
